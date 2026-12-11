@@ -1,31 +1,109 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tian Qiu</title>
-<meta name="description" content="Homepage of Tian Qiu, economics. Research, papers and CV.">
-<meta property="og:title" content="Tian Qiu">
-<meta property="og:description" content="Homepage of Tian Qiu, economics. Research, papers and CV.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://tianqiu-econ.github.io/">
-<link rel="stylesheet" href="assets/style.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tian Qiu | Economics</title>
+  <meta name="description" content="Academic homepage of Tian Qiu. Economics research, working papers and contact information.">
+  <meta property="og:title" content="Tian Qiu | Economics">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://tianqiu-econ.github.io/">
+  <link rel="stylesheet" href="assets/style.css">
 </head>
-<body>
-<div class="wrap">
-<nav><a class="name" href="index.html">Tian Qiu</a><span class="links"><a href="index.html" class="active">Home</a><a href="research.html">Research</a><a href="cv.html">CV &amp; Contact</a></span></nav>
-<main>
-<div class="profile">
-<div class="text">
-<h1>Tian Qiu</h1>
-<p class="sub">[Position], [Institution]</p>
-<p>[One short paragraph: who you are, your research areas, and what you are working on. Link to the <a href="research.html">research page</a> and your <a href="cv.html">CV</a>.]</p>
-<p><a href="research.html">Research</a> &middot; <a href="cv.html">CV &amp; Contact</a></p>
-</div>
-<img src="assets/photo.jpg" alt="Tian Qiu" onerror="this.style.display='none'">
-</div>
-</main>
-<footer>&copy; 2026 Tian Qiu &middot; Last updated November 2026</footer>
-</div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <nav class="wrap" aria-label="Main navigation">
+      <a class="name" href="#top">Tian Qiu</a>
+      <div class="navlinks">
+        <a href="#about">About</a>
+        <a href="#research">Research</a>
+        <a href="cv.html">CV</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="wrap" id="main">
+    <header class="profile" id="contact">
+      <div class="portrait">
+        <span aria-hidden="true">TQ</span>
+        <img src="assets/Portrait-Retouched-02.png" alt="Tian Qiu" onerror="this.hidden = true">
+      </div>
+      <div>
+        <h1>Tian Qiu</h1>
+        <p class="discipline">MRes in Economics Analysis, IDEA Program<br>
+          Universitat Autònoma de Barcelona &amp; Barcelona School of Economics</p>
+        <div class="quicklinks">
+          <a href="cv.html">CV</a>
+          <a href="https://github.com/tianqiu-econ">GitHub</a>
+          <a href="mailto:tianqiu.econ@gmail.com">tianqiu.econ@gmail.com</a>
+          <a href="mailto:tian.qiu@uab.cat">tian.qiu@uab.cat</a>
+        </div>
+      </div>
+    </header>
+
+    <section class="bio" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <p>I am an MRes student in Economics Analysis at the IDEA program of Universitat Autònoma de Barcelona and the Barcelona School of Economics. I am broadly interested in economics. My work so far has focused on economic networks, industrial organization, and behavioral economics. I enjoy using economic models to understand how individuals and firms respond to one another.</p>
+    </section>
+
+    <section id="research" aria-labelledby="working-title">
+      <h2 id="working-title">Working papers</h2>
+      <article class="paper">
+        <h3>Buying Differentiation: Customer Acquisition under Local Network Effects</h3>
+        <details>
+          <summary>Abstract</summary>
+          <p>Firms pay to win a rival's customers, and with local network effects each customer won also raises the product's value to her contacts; it is less clear how the rival's later price response shapes which customers to buy. We ask this question in a Hotelling duopoly in which firms subsidize a given number of customers before uniform prices are renewed. Anticipated repricing raises the value of customers whose contacts near the pricing margin already prefer the firm, so firms buy differentiation rather than sales: relative to fixed prices, they acquire deeper in the rival's territory when contacts cross preferences and closer to their own side when contacts are homophilous. When both firms pay each customer exactly her resistance, they differentiate more than is socially optimal and consumers lose.</p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>When Others Misread Present Bias</h3>
+        <details>
+          <summary>Abstract</summary>
+          <p>When a costly step can be postponed, others see who has taken it but not why. They read delay both as news about whether waiting pays and as a signal about the person who waits. I study a society whose model understates present bias and ask who pays for its error. Fitting its model to data, society concludes that waiting pays more than it does, which raises delay, and that too many of those who wait cannot act early, which lowers delay through an image cost. Those who cannot act early never choose to wait, yet they bear this cost. For a small error, a more precise causal estimate of what waiting yields curbs delay and shifts the image cost onto them, while publishing the share who cannot act early does the reverse. Better information about the return can thus raise total welfare while making everyone who cannot act early worse off. No statistic on the return raises welfare under every criterion between the deciding and the long-run self.</p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>Targeting Concealment: Network Interventions When Evidence Is Manipulable</h3>
+        <details>
+          <summary>Abstract</summary>
+          <p>Whom should a regulator target when an organization can manipulate the evidence used to identify it? In a linear–quadratic network game, a manager buys concealment capacity at some members to depress the evidence that drives enforcement, while harm spreads through the network. I show that the value of disrupting a member is its concealment power times an affine function of its harm ratio, the harm it enables per unit of evidence it removes, and that the enforcement rule and the regulator’s objective affect how members are ranked only through the intercept. A single network threshold therefore decides when harm-based and information-based targets differ, and the rule decides the direction: under a fixed rule, restored evidence deters harm and pulls the targets together, whereas under rules that adjust to the intervention it invites concealment elsewhere and pushes them apart. With weak spillovers, shortest paths and distances between harm and evidence decide the targets. With a budget, an optimal policy that exhausts the budget while enforcement uses evidence is described by two numbers, and disrupting concealment where the harm ratio is high substitutes for commitment.</p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>Answer or Refer? Platform Design and Downstream Entry</h3>
+        <p class="meta">with Ge Zhu and Wei Que</p>
+        <details>
+          <summary>Abstract</summary>
+          <p>A platform can answer a query or refer the user to an offline meeting place, and such places enter freely. Entry dissipates what they earn from referrals, so a platform that refers too little with their number fixed can refer too much once entry responds. The reversal needs elastic participation and a large platform claim. At a given design, a platform gains from a small listing fee, or from a subsidy if it earns enough on referrals. Part of a referral’s surplus stays with people outside the platform’s contracts, beyond the reach of listing prices and competition for users.</p>
+        </details>
+      </article>
+    </section>
+
+    <section id="work-in-progress" aria-labelledby="progress-title">
+      <h2 id="progress-title">Work in progress</h2>
+      <article class="paper">
+        <h3>Good Enough to Buy? Shopping Agents, Commissions, and Disclosure</h3>
+        <details>
+          <summary>Abstract</summary>
+          <p>A shopping agent can compare offers that it cannot purchase without the buyer’s help. Should the platform tell the buyer when taking over checkout would have paid? I study a duopoly in which buyers revise their purchase standards using feedback from past orders. When receipts report purchases alone, the mismatches a standard permits lower the standard itself. Reporting missed gains stops this, induces more buyers to take over and improves matching, yet prices can rise, so more handoffs need not mean more competition. The platform’s incentive to disclose depends on which sales earn it a commission. When all sales earn the same percentage, the platform favors disclosure exactly when it raises prices. When only automated sales earn a commission, the platform can oppose disclosure even as prices rise, and in the baseline its preferred disclosure frequency never falls as the commission rate rises. Consumers lose from disclosure when the higher price paid on every order outweighs the gains from the additional switches.</p>
+        </details>
+      </article>
+
+      <article class="paper">
+        <h3>Cleansing or Paralysis? Corruption Disclosure and Land Allocation</h3>
+        <p class="meta">with Ge Zhu</p>
+        <details>
+          <summary>Abstract</summary>
+          <p>Public anti-corruption disclosure can discipline local officials, but it can also make them reluctant to act. We study this trade-off in China’s primary land market, where officials decide whether to bring land projects to auction and how much to distort allocation conditional on auction. We develop a Bayesian persuasion model in which central disclosures shift officials’ beliefs about enforcement, and estimate it using a panel of 330 cities from 2005 to 2023 and staggered exposure to anti-corruption documentaries. Reduced-form estimates show that stronger documentary signals reduce land transactions and raise auction premiums. The price response is ambiguous: higher premiums may reflect cleaner allocation or scarcity from reduced supply. The structural decomposition resolves this ambiguity. About 84 percent of the disclosure-induced premium response is attributable to supply contraction, while 16 percent reflects allocative cleansing. In a local land-market welfare functional that rewards transaction volume and clean allocation while penalizing paralysis and disclosure costs, observed disclosure intensity is about five times the model-implied optimum. Public enforcement signals therefore discipline corruption partly by inducing bureaucratic retreat.</p>
+        </details>
+      </article>
+    </section>
+
+  </main>
+  <footer class="wrap">&copy; 2026 Tian Qiu <a href="#top">Back to top ↑</a></footer>
 </body>
 </html>

@@ -1,7 +1,7 @@
-# tianqiu-econ.github.io
+# Tian Qiu
 
-Personal academic homepage (plain HTML/CSS, no build step).
+Edit `index.html` for the single-page academic site and `assets/style.css` for its theme. Open the homepage directly in a browser to preview. GitHub Pages can serve it without a build step.
 
-- Edit `index.html`, `research.html`, `cv.html`
-- Style: `assets/style.css`
-- Put `photo.jpg` and `cv.pdf` in `assets/`
+Replace the bracketed draft content before publication. The profile portrait is stored at `assets/Portrait-Retouched-02.png`. To enable the CV download, place the PDF at `assets/cv.pdf` and change the profile’s CV link to point to the PDF.
+
+The older `research.html` address redirects to the research section. The CV link opens `cv.html` while the PDF is pending.

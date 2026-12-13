@@ -57,6 +57,19 @@ summary { cursor: pointer; width: fit-content; font-size: .82rem; }
 details p { margin: .6rem 0; }
 .paper + .paper { margin-top: 1.6rem; }
 footer { border-top: 1px solid var(--rule); padding-block: 1rem 2.5rem; }
+.home {
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-family: var(--serif);
+}
+.home nav,
+.home .name,
+.home .quicklinks,
+.home summary,
+.home footer {
+  font-family: var(--sans);
+}
+.home footer { gap: .35rem 1rem; }
 @media (max-width: 42rem) {
   .wrap { width: calc(100% - 2rem); }
   .profile { grid-template-columns: 1fr; gap: 1.25rem; }
